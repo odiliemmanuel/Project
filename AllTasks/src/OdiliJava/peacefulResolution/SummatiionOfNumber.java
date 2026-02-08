@@ -1,4 +1,4 @@
-package OdiliJava.PeacefulResolution;//understanding phase:
+package OdiliJava.peacefulResolution;//understanding phase:
 
 //- prompt the user to enter a set of integers
 //- print the sum of the even and odd numbers

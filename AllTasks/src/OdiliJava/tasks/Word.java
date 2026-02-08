@@ -1,4 +1,4 @@
-package OdiliJava.Tasks;
+package OdiliJava.tasks;
 
 public class Word{
     public static void main(String[] args){

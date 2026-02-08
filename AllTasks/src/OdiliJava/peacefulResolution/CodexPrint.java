@@ -1,4 +1,4 @@
-package OdiliJava.PeacefulResolution;
+package OdiliJava.peacefulResolution;
 
 public class CodexPrint {
         public static void main(String[] args) {

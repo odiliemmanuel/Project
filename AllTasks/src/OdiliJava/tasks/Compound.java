@@ -1,4 +1,4 @@
-package OdiliJava.Tasks;
+package OdiliJava.tasks;
 
 public class Compound {
         public static void main(String[] args) {

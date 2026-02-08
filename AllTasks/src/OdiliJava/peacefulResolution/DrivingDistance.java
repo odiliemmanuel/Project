@@ -1,4 +1,4 @@
-package OdiliJava.PeacefulResolution;
+package OdiliJava.peacefulResolution;
 
 import java.util.Scanner;
         public class DrivingDistance {

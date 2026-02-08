@@ -1,4 +1,4 @@
-package OdiliJava.Tasks;
+package OdiliJava.tasks;
 
 import java.util.ArrayList;
 import java.util.Scanner;
